@@ -1,0 +1,9 @@
+footer {
+  border-top: 1px solid var(--uw-color-outline);
+}
+
+@media (min-width: 768px) {
+  footer {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

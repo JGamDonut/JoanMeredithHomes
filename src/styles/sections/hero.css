@@ -1,0 +1,21 @@
+.intro {
+  padding-bottom: var(--uw-space-md);
+}
+
+.hero img {
+  aspect-ratio: 3 / 4;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    align-items: end;
+  }
+
+  .intro {
+    grid-column: span 6;
+  }
+
+  .hero figure {
+    grid-column: 8 / -1;
+  }
+}

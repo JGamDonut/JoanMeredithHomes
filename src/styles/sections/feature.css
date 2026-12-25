@@ -1,0 +1,26 @@
+.feature {
+  gap: var(--uw-space-lg) 0;
+}
+
+.mirrored {
+  padding-top: 0;
+}
+
+@media (min-width: 768px) {
+  .feature > div {
+    grid-column: 9 / -1;
+  }
+
+  .feature > img {
+    grid-column: 1 / 10;
+  }
+
+  .mirrored > div {
+    grid-column: 1 / 5;
+  }
+
+  .mirrored figure {
+    grid-column: 4 / -1;
+    grid-row: 2;
+  }
+}
