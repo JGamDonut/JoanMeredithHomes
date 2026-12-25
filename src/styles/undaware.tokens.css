@@ -1,0 +1,19 @@
+:root {
+  --uw-color-bg: #f6f4ef;
+  --uw-color-text: #1c1917;
+  --uw-color-muted: #625d5b;
+  --uw-color-accent: #2d4a3e;
+  --uw-color-light: #fffbff;
+  --uw-color-outline: #d6d1c9;
+  --uw-font-family-body: 'Instrument Sans', sans-serif;
+  --uw-font-family-heading: 'Instrument Serif', serif;
+  --uw-font-size-body: 18px;
+  --uw-leading-normal: 28px;
+  --uw-space-sm: 12px;
+  --uw-space-md: 24px;
+  --uw-space-lg: 48px;
+  --uw-space-section: var(--uw-space-lg);
+}
+@media (min-width: 768px) {
+  :root { --uw-space-section: 128px; }
+}

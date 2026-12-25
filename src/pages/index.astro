@@ -1,0 +1,95 @@
+---
+import '@fontsource/instrument-sans/latin-400.css';
+import '@fontsource/instrument-sans/latin-500.css';
+import '@fontsource/instrument-serif/latin-400.css';
+import { Container, Stack } from '@undaware/astro';
+import '../styles/global.css';
+import { Image } from 'astro:assets';
+import living from '../../images/hero_living_space.jpg';
+import kitchen from '../../images/craft_kitchen_detail.jpg';
+import bedroom from '../../images/bedroom_sanctuary.jpg';
+
+const email = 'hello@joanmeredithhomes.com';
+const principles = [
+  ['Access', 'Good architecture should not require high budgets. We partner with families and trusts to stretch every dollar.'],
+  ['Materiality', 'Honest timber, ceramic tile, and limewashed plaster age gracefully with minimal maintenance over decades.'],
+  ['Restraint', 'We remove visual noise, open sightlines to daylight, and build custom storage so modest footprints feel generous.'],
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JoanMeredithHomes — Editorial</title>
+    <meta name="description" content="JoanMeredithHomes designs and renovates residences for low-income households." />
+  </head>
+  <body>
+    <Container class="page" maxWidth="1184px">
+      <header>
+        <strong>JoanMeredithHomes</strong>
+        <span>Interim Edition — 2026</span>
+      </header>
+      <main>
+        <section class="hero grid">
+          <Stack class="intro" gap="lg">
+            <Stack gap="md">
+              <span class="accent">Residential Renovation &amp; Design</span>
+              <h1>Dignified homes, thoughtfully remade.</h1>
+            </Stack>
+            <p>We design and renovate residences for low-income households—bringing enduring materials, natural light, and architectural calm to everyday living.</p>
+            <a href={`mailto:${email}`}>Inquire about a project</a>
+          </Stack>
+          <Stack as="figure" gap="sm">
+            <Image src={living} priority alt="Renovated living room with warm limewashed plaster walls, built-in oak shelving, and morning sunlight" />
+            <figcaption>Eastside Residence — Plaster, white oak, and restored daylight</figcaption>
+          </Stack>
+        </section>
+        <section class="practice grid">
+          <h2 class="label">Our Practice</h2>
+          <div class="principles grid">
+            {principles.map(([title, copy]) => (
+              <Stack gap="sm">
+                <h3 class="accent">{title}</h3>
+                <p>{copy}</p>
+              </Stack>
+            ))}
+          </div>
+        </section>
+        <section class="feature">
+          <Stack gap="sm">
+            <span>Kitchen Craft</span>
+            <h2>Quiet luxury inside a compact footprint.</h2>
+            <p>Hand-glazed ceramic tile and solid oak counters replace short-lived laminates—proving durability and warmth belong together.</p>
+          </Stack>
+          <Image src={kitchen} alt="Compact renovated kitchen featuring warm ceramic tile backsplash and solid white oak countertop" />
+        </section>
+        <section class="feature mirrored">
+          <Stack gap="sm">
+            <span>Sanctuary</span>
+            <h2>Proportion, light, and care—not square footage.</h2>
+            <p>Every renovation prioritizes acoustic quiet, cross-ventilation, and tactile finishes that make coming home restorative.</p>
+          </Stack>
+          <Stack as="figure" gap="sm">
+            <Image src={bedroom} alt="Serene renovated bedroom with alabaster walls, natural linen bedding, and timber window shadows" />
+            <figcaption>Unit 4B — Restored timber casement and limewash finish</figcaption>
+          </Stack>
+        </section>
+      </main>
+      <footer class="grid">
+        <Stack gap="sm">
+          <strong>JoanMeredithHomes</strong>
+          <p>Affordable residential renovation and interior architecture.</p>
+        </Stack>
+        <Stack gap="sm">
+          <span>Direct Contact</span>
+          <a href={`mailto:${email}`}>{email}</a>
+        </Stack>
+        <Stack gap="sm">
+          <span>Status</span>
+          <p>Full project archive and case studies launching soon.</p>
+        </Stack>
+      </footer>
+    </Container>
+  </body>
+</html>

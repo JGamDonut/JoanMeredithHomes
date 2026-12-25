@@ -1,0 +1,26 @@
+.grid,
+.feature {
+  display: grid;
+  gap: var(--uw-space-lg);
+}
+
+section,
+footer {
+  padding-block: var(--uw-space-section);
+}
+
+.uw-stack {
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .page {
+    --uw-container-gutter: var(--uw-space-lg);
+  }
+
+  .hero,
+  .practice,
+  .feature {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}

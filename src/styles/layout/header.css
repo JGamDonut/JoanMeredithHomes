@@ -1,0 +1,10 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--uw-space-sm);
+  padding-block: var(--uw-space-lg);
+  border-bottom: 1px solid var(--uw-color-outline);
+}
+header span {
+  text-align: right;
+}
